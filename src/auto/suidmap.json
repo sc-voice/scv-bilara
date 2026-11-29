@@ -1019,6 +1019,7 @@
 		"translation/en/sujato": "sutta/an/an3",
 		"translation/pt/laera-quaresma": "sutta/an/an3",
 		"translation/ru/o": "sutta/an/an3",
+		"translation/ru/sv": "sutta/an/an3",
 		"root/pli/ms": "sutta/an/an3"
 	},
 	"an3.81": {
@@ -11780,6 +11781,7 @@
 	"mn131": {
 		"translation/de/sabbamitta": "sutta/mn",
 		"translation/en/sujato": "sutta/mn",
+		"translation/fr/marion": "sutta/mn",
 		"translation/it/giovannizappa": "sutta/mn",
 		"translation/lt/piyadassi": "sutta/mn",
 		"translation/ru/sv": "sutta/mn",
@@ -14842,6 +14844,7 @@
 	"sn4.1": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
@@ -14849,6 +14852,7 @@
 	"sn4.2": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
