@@ -10698,6 +10698,10 @@
 		"translation/en/kelly": "sutta/kn/mil",
 		"root/pli/ms": "sutta/kn/mil"
 	},
+	"mil5.3.2": {
+		"translation/en/kelly": "sutta/kn/mil",
+		"root/pli/ms": "sutta/kn/mil"
+	},
 	"mn1": {
 		"translation/de/sabbamitta": "sutta/mn",
 		"translation/en/sujato": "sutta/mn",
@@ -29580,9 +29584,6 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.12": {
-		"root/pli/ms": "sutta/kn/mil"
-	},
-	"mil5.3.2": {
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.3": {
