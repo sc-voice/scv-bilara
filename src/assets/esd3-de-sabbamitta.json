@@ -443,7 +443,7 @@
     {
       "id": "Blitz",
       "group": "Examples",
-      "links": 15
+      "links": 16
     },
     {
       "id": "Bodensatz",
@@ -2113,7 +2113,7 @@
     {
       "id": "in die Pflicht",
       "group": "Examples",
-      "links": 1
+      "links": 5
     },
     {
       "id": "in einem eingeschränkten Sinn",
@@ -3238,7 +3238,7 @@
     {
       "id": "soll nach meinem Ende euer Lehrer sein",
       "group": "Examples",
-      "links": 1
+      "links": 0
     },
     {
       "id": "Sonnenschirm-Orchideenbaum",
@@ -3573,7 +3573,7 @@
     {
       "id": "Verantwortung",
       "group": "Examples",
-      "links": 5
+      "links": 7
     },
     {
       "id": "verbindliches, kategorisches Löwengebrüll",
@@ -4678,7 +4678,7 @@
       "id": "dn31",
       "group": "dn",
       "rank": 1,
-      "links": 8
+      "links": 9
     },
     {
       "id": "mn9",
@@ -4750,7 +4750,7 @@
       "id": "mn99",
       "group": "mn",
       "rank": 4,
-      "links": 6
+      "links": 7
     },
     {
       "id": "thag20.1",
@@ -4780,7 +4780,7 @@
       "id": "dn16",
       "group": "dn",
       "rank": 1,
-      "links": 61
+      "links": 60
     },
     {
       "id": "an4.89",
@@ -4984,7 +4984,7 @@
       "id": "dn26",
       "group": "dn",
       "rank": 1,
-      "links": 15
+      "links": 16
     },
     {
       "id": "dn2",
@@ -7090,7 +7090,7 @@
       "id": "dn25",
       "group": "dn",
       "rank": 1,
-      "links": 30
+      "links": 31
     },
     {
       "id": "dn3",
@@ -7209,7 +7209,7 @@
     {
       "id": "an7.28",
       "group": "an",
-      "rank": 2,
+      "rank": 3,
       "links": 3
     },
     {
@@ -7473,19 +7473,19 @@
     {
       "id": "thag1.41",
       "group": "thag",
-      "rank": 6,
+      "rank": 7,
       "links": 1
     },
     {
       "id": "thag1.50",
       "group": "thag",
-      "rank": 7,
+      "rank": 8,
       "links": 1
     },
     {
       "id": "sn1.40",
       "group": "sn",
-      "rank": 8,
+      "rank": 9,
       "links": 1
     },
     {
@@ -7861,13 +7861,13 @@
       "links": 2
     },
     {
-      "id": "an3.114",
+      "id": "an4.223",
       "group": "an",
       "rank": 5,
       "links": 2
     },
     {
-      "id": "an4.223",
+      "id": "an3.114",
       "group": "an",
       "rank": 6,
       "links": 2
@@ -9664,7 +9664,7 @@
       "id": "sn3.25",
       "group": "sn",
       "rank": 1,
-      "links": 3
+      "links": 4
     },
     {
       "id": "sn45.170",
@@ -13101,8 +13101,8 @@
     {
       "id": "an3.40",
       "group": "an",
-      "rank": 46,
-      "links": 1
+      "rank": 1,
+      "links": 2
     },
     {
       "id": "sn35.232",
@@ -13813,6 +13813,12 @@
       "links": 4
     },
     {
+      "id": "mn48",
+      "group": "mn",
+      "rank": 1,
+      "links": 6
+    },
+    {
       "id": "an9.43",
       "group": "an",
       "rank": 2,
@@ -13961,12 +13967,6 @@
       "group": "an",
       "rank": 1,
       "links": 3
-    },
-    {
-      "id": "mn48",
-      "group": "mn",
-      "rank": 1,
-      "links": 5
     },
     {
       "id": "sn12.32",
@@ -16887,7 +16887,7 @@
     {
       "id": "an4.258",
       "group": "an",
-      "rank": 1,
+      "rank": 2,
       "links": 1
     },
     {
@@ -21709,53 +21709,58 @@
     },
     {
       "source": "Blitz",
-      "target": "thag1.41",
+      "target": "dn25",
       "rank": 6
     },
     {
       "source": "Blitz",
-      "target": "thag1.50",
+      "target": "thag1.41",
       "rank": 7
     },
     {
       "source": "Blitz",
-      "target": "sn1.40",
+      "target": "thag1.50",
       "rank": 8
     },
     {
       "source": "Blitz",
-      "target": "sn4.6",
+      "target": "sn1.40",
       "rank": 9
     },
     {
       "source": "Blitz",
-      "target": "sn6.13",
+      "target": "sn4.6",
       "rank": 10
     },
     {
       "source": "Blitz",
-      "target": "an5.31",
+      "target": "sn6.13",
       "rank": 11
     },
     {
       "source": "Blitz",
-      "target": "sn3.24",
+      "target": "an5.31",
       "rank": 12
     },
     {
       "source": "Blitz",
-      "target": "mn66",
+      "target": "sn3.24",
       "rank": 13
     },
     {
       "source": "Blitz",
-      "target": "dn20",
+      "target": "mn66",
       "rank": 14
     },
     {
       "source": "Blitz",
-      "target": "thag20.1",
+      "target": "dn20",
       "rank": 15
+    },
+    {
+      "source": "Blitz",
+      "target": "thag20.1",
+      "rank": 16
     },
     {
       "source": "Bodensatz",
@@ -22219,12 +22224,12 @@
     },
     {
       "source": "dankbar",
-      "target": "an3.114",
+      "target": "an4.223",
       "rank": 5
     },
     {
       "source": "dankbar",
-      "target": "an4.223",
+      "target": "an3.114",
       "rank": 6
     },
     {
@@ -33769,8 +33774,28 @@
     },
     {
       "source": "in die Pflicht",
-      "target": "dn33",
+      "target": "mn48",
       "rank": 1
+    },
+    {
+      "source": "in die Pflicht",
+      "target": "sn3.25",
+      "rank": 2
+    },
+    {
+      "source": "in die Pflicht",
+      "target": "dn31",
+      "rank": 3
+    },
+    {
+      "source": "in die Pflicht",
+      "target": "mn99",
+      "rank": 4
+    },
+    {
+      "source": "in die Pflicht",
+      "target": "dn26",
+      "rank": 5
     },
     {
       "source": "in einem eingeschränkten Sinn",
@@ -41508,11 +41533,6 @@
       "rank": 7
     },
     {
-      "source": "soll nach meinem Ende euer Lehrer sein",
-      "target": "dn16",
-      "rank": 1
-    },
-    {
       "source": "Sonnenschirm-Orchideenbaum",
       "target": "an7.69",
       "rank": 1
@@ -43884,28 +43904,38 @@
     },
     {
       "source": "Verantwortung",
-      "target": "an4.258",
+      "target": "an3.40",
       "rank": 1
     },
     {
       "source": "Verantwortung",
-      "target": "an7.28",
+      "target": "an4.258",
       "rank": 2
     },
     {
       "source": "Verantwortung",
-      "target": "dn9",
+      "target": "an7.28",
       "rank": 3
     },
     {
       "source": "Verantwortung",
-      "target": "snp1.10",
+      "target": "dn9",
       "rank": 4
     },
     {
       "source": "Verantwortung",
-      "target": "sn10.12",
+      "target": "dn33",
       "rank": 5
+    },
+    {
+      "source": "Verantwortung",
+      "target": "snp1.10",
+      "rank": 6
+    },
+    {
+      "source": "Verantwortung",
+      "target": "sn10.12",
+      "rank": 7
     },
     {
       "source": "verbindliches, kategorisches Löwengebrüll",
