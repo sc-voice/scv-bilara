@@ -10713,6 +10713,10 @@
 		"translation/en/kelly": "sutta/kn/mil",
 		"root/pli/ms": "sutta/kn/mil"
 	},
+	"mil5.3.4": {
+		"translation/en/kelly": "sutta/kn/mil",
+		"root/pli/ms": "sutta/kn/mil"
+	},
 	"mn1": {
 		"translation/de/sabbamitta": "sutta/mn",
 		"translation/en/sujato": "sutta/mn",
@@ -16040,6 +16044,7 @@
 	"sn12.33": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
@@ -29602,9 +29607,6 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.12": {
-		"root/pli/ms": "sutta/kn/mil"
-	},
-	"mil5.3.4": {
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.5": {
