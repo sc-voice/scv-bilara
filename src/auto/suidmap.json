@@ -9731,21 +9731,25 @@
 	"iti104": {
 		"translation/de/sabbamitta": "sutta/kn/iti/vagga11",
 		"translation/en/sujato": "sutta/kn/iti/vagga11",
+		"translation/lt/piyadassi": "sutta/kn/iti/vagga11",
 		"root/pli/ms": "sutta/kn/iti/vagga11"
 	},
 	"iti105": {
 		"translation/de/sabbamitta": "sutta/kn/iti/vagga11",
 		"translation/en/sujato": "sutta/kn/iti/vagga11",
+		"translation/lt/piyadassi": "sutta/kn/iti/vagga11",
 		"root/pli/ms": "sutta/kn/iti/vagga11"
 	},
 	"iti106": {
 		"translation/de/sabbamitta": "sutta/kn/iti/vagga11",
 		"translation/en/sujato": "sutta/kn/iti/vagga11",
+		"translation/lt/piyadassi": "sutta/kn/iti/vagga11",
 		"root/pli/ms": "sutta/kn/iti/vagga11"
 	},
 	"iti107": {
 		"translation/de/sabbamitta": "sutta/kn/iti/vagga11",
 		"translation/en/sujato": "sutta/kn/iti/vagga11",
+		"translation/lt/piyadassi": "sutta/kn/iti/vagga11",
 		"root/pli/ms": "sutta/kn/iti/vagga11"
 	},
 	"iti108": {
@@ -10714,6 +10718,10 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.4": {
+		"translation/en/kelly": "sutta/kn/mil",
+		"root/pli/ms": "sutta/kn/mil"
+	},
+	"mil5.3.5": {
 		"translation/en/kelly": "sutta/kn/mil",
 		"root/pli/ms": "sutta/kn/mil"
 	},
@@ -14883,6 +14891,7 @@
 	"sn4.3": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
@@ -14890,6 +14899,7 @@
 	"sn4.4": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
@@ -14897,6 +14907,7 @@
 	"sn4.5": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
@@ -14918,6 +14929,7 @@
 	"sn4.8": {
 		"translation/de/sabbamitta": "sutta/sn/sn4",
 		"translation/en/sujato": "sutta/sn/sn4",
+		"translation/lt/piyadassi": "sutta/sn/sn4",
 		"translation/ru/sv": "sutta/sn/sn4",
 		"translation/sr/brankokovacevic": "sutta/sn/sn4",
 		"root/pli/ms": "sutta/sn/sn4"
@@ -15892,6 +15904,7 @@
 	"sn12.10": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/lt/piyadassi": "sutta/sn/sn12",
 		"translation/ru/sv": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
@@ -16008,18 +16021,21 @@
 	"sn12.27": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
 	"sn12.28": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
 	"sn12.29": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
@@ -16078,18 +16094,21 @@
 	"sn12.38": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
 	"sn12.39": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
 	"sn12.40": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
@@ -16108,6 +16127,7 @@
 	"sn12.43": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/fr/marion": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
@@ -16261,6 +16281,7 @@
 	"sn12.67": {
 		"translation/de/sabbamitta": "sutta/sn/sn12",
 		"translation/en/sujato": "sutta/sn/sn12",
+		"translation/lt/piyadassi": "sutta/sn/sn12",
 		"translation/sr/brankokovacevic": "sutta/sn/sn12",
 		"root/pli/ms": "sutta/sn/sn12"
 	},
@@ -17797,6 +17818,7 @@
 	"sn22.60": {
 		"translation/de/sabbamitta": "sutta/sn/sn22",
 		"translation/en/sujato": "sutta/sn/sn22",
+		"translation/lt/piyadassi": "sutta/sn/sn22",
 		"translation/sr/brankokovacevic": "sutta/sn/sn22",
 		"root/pli/ms": "sutta/sn/sn22"
 	},
@@ -21015,6 +21037,7 @@
 		"translation/de/sabbamitta": "sutta/sn/sn42",
 		"translation/en/sujato": "sutta/sn/sn42",
 		"translation/fr/noeismet": "sutta/sn/sn42",
+		"translation/lt/piyadassi": "sutta/sn/sn42",
 		"translation/ru/sv": "sutta/sn/sn42",
 		"root/pli/ms": "sutta/sn/sn42"
 	},
@@ -27570,18 +27593,21 @@
 	"ud1.1": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga1",
 		"translation/en/sujato": "sutta/kn/ud/vagga1",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga1",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga1",
 		"root/pli/ms": "sutta/kn/ud/vagga1"
 	},
 	"ud1.2": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga1",
 		"translation/en/sujato": "sutta/kn/ud/vagga1",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga1",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga1",
 		"root/pli/ms": "sutta/kn/ud/vagga1"
 	},
 	"ud1.3": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga1",
 		"translation/en/sujato": "sutta/kn/ud/vagga1",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga1",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga1",
 		"root/pli/ms": "sutta/kn/ud/vagga1"
 	},
@@ -27618,6 +27644,7 @@
 	"ud1.9": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga1",
 		"translation/en/sujato": "sutta/kn/ud/vagga1",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga1",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga1",
 		"root/pli/ms": "sutta/kn/ud/vagga1"
 	},
@@ -27993,6 +28020,7 @@
 	"ud8.1": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga8",
 		"translation/en/sujato": "sutta/kn/ud/vagga8",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga8",
 		"translation/pl/hardao": "sutta/kn/ud/vagga8",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga8",
 		"root/pli/ms": "sutta/kn/ud/vagga8"
@@ -28000,12 +28028,14 @@
 	"ud8.2": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga8",
 		"translation/en/sujato": "sutta/kn/ud/vagga8",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga8",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga8",
 		"root/pli/ms": "sutta/kn/ud/vagga8"
 	},
 	"ud8.3": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga8",
 		"translation/en/sujato": "sutta/kn/ud/vagga8",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga8",
 		"translation/pl/hardao": "sutta/kn/ud/vagga8",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga8",
 		"root/pli/ms": "sutta/kn/ud/vagga8"
@@ -28013,6 +28043,7 @@
 	"ud8.4": {
 		"translation/de/sabbamitta": "sutta/kn/ud/vagga8",
 		"translation/en/sujato": "sutta/kn/ud/vagga8",
+		"translation/lt/piyadassi": "sutta/kn/ud/vagga8",
 		"translation/sr/brankokovacevic": "sutta/kn/ud/vagga8",
 		"root/pli/ms": "sutta/kn/ud/vagga8"
 	},
@@ -29607,9 +29638,6 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.12": {
-		"root/pli/ms": "sutta/kn/mil"
-	},
-	"mil5.3.5": {
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.6": {
