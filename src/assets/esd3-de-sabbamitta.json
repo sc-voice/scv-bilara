@@ -33,7 +33,7 @@
     {
       "id": "abwägen, bevor du handelst",
       "group": "Examples",
-      "links": 1
+      "links": 2
     },
     {
       "id": "ach!",
@@ -2758,7 +2758,7 @@
     {
       "id": "nicht auf mündliche Überlieferung",
       "group": "Examples",
-      "links": 0
+      "links": 3
     },
     {
       "id": "nicht beschämend",
@@ -4699,6 +4699,12 @@
       "links": 12
     },
     {
+      "id": "an8.12",
+      "group": "an",
+      "rank": 1,
+      "links": 7
+    },
+    {
       "id": "mn5",
       "group": "mn",
       "rank": 1,
@@ -6471,7 +6477,7 @@
     {
       "id": "dhp273-289",
       "group": "dhp",
-      "rank": 2,
+      "rank": 3,
       "links": 3
     },
     {
@@ -7792,7 +7798,7 @@
       "id": "an3.66",
       "group": "an",
       "rank": 1,
-      "links": 5
+      "links": 6
     },
     {
       "id": "mn7",
@@ -8122,7 +8128,7 @@
       "id": "an3.65",
       "group": "an",
       "rank": 2,
-      "links": 5
+      "links": 6
     },
     {
       "id": "an8.25",
@@ -8158,7 +8164,7 @@
       "id": "an4.193",
       "group": "an",
       "rank": 2,
-      "links": 3
+      "links": 4
     },
     {
       "id": "an2.64-76",
@@ -9629,12 +9635,6 @@
       "group": "sn",
       "rank": 3,
       "links": 3
-    },
-    {
-      "id": "an8.12",
-      "group": "an",
-      "rank": 1,
-      "links": 6
     },
     {
       "id": "mn126",
@@ -18606,6 +18606,11 @@
       "source": "abwägen, bevor du handelst",
       "target": "mn56",
       "rank": 1
+    },
+    {
+      "source": "abwägen, bevor du handelst",
+      "target": "an8.12",
+      "rank": 2
     },
     {
       "source": "ach!",
@@ -38523,6 +38528,21 @@
       "rank": 2
     },
     {
+      "source": "nicht auf mündliche Überlieferung",
+      "target": "an3.66",
+      "rank": 1
+    },
+    {
+      "source": "nicht auf mündliche Überlieferung",
+      "target": "an4.193",
+      "rank": 2
+    },
+    {
+      "source": "nicht auf mündliche Überlieferung",
+      "target": "an3.65",
+      "rank": 3
+    },
+    {
       "source": "nicht euer",
       "target": "sn35.101",
       "rank": 1
@@ -48654,22 +48674,22 @@
     },
     {
       "source": "zeig.* den weg",
-      "target": "sn24.5",
+      "target": "mn76",
       "rank": 1
     },
     {
       "source": "zeig.* den weg",
-      "target": "dhp273-289",
+      "target": "sn24.5",
       "rank": 2
     },
     {
       "source": "zeig.* den weg",
-      "target": "mn107",
+      "target": "dhp273-289",
       "rank": 3
     },
     {
       "source": "zeig.* den weg",
-      "target": "mn76",
+      "target": "mn107",
       "rank": 4
     },
     {
