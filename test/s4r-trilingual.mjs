@@ -117,11 +117,11 @@ describe("Seeker - Trilingual", function () {
       pattern: "\\bAutorität",
     });
     expect(lines.slice(0,5)).toEqual([
-      `${de_sab}an/an4/an4.193_translation-de-sabbamitta.json:4`,
-      `${de_sab}an/an3/an3.66_translation-de-sabbamitta.json:4`,
-      `${de_sab}an/an3/an3.65_translation-de-sabbamitta.json:4`,
       `${de_sab}an/an5/an5.133_translation-de-sabbamitta.json:3`,
-      `${de_sab}mn/mn76_translation-de-sabbamitta.json:2`,
+      `${de_sab}an/an3/an3.14_translation-de-sabbamitta.json:2`,
+      `${de_sab}kn/thag/thag20.1_translation-de-sabbamitta.json:1`,
+      `${de_sab}kn/cp/cp2_translation-de-sabbamitta.json:1`,
+      `${de_sab}dn/dn26_translation-de-sabbamitta.json:1`,
     ]);
   });
 
