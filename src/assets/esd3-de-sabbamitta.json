@@ -373,7 +373,7 @@
     {
       "id": "Beschützer",
       "group": "Examples",
-      "links": 20
+      "links": 19
     },
     {
       "id": "besitzt vier Grundlagen",
@@ -773,7 +773,7 @@
     {
       "id": "die Anhänglichkeit losgelassen",
       "group": "Examples",
-      "links": 1
+      "links": 0
     },
     {
       "id": "die ausführliche Bedeutung",
@@ -2763,7 +2763,7 @@
     {
       "id": "nicht beschämend",
       "group": "Examples",
-      "links": 0
+      "links": 1
     },
     {
       "id": "nicht euer",
@@ -6087,8 +6087,8 @@
     {
       "id": "dhp306-319",
       "group": "dhp",
-      "rank": 5,
-      "links": 1
+      "rank": 1,
+      "links": 2
     },
     {
       "id": "thag17.2",
@@ -7021,12 +7021,6 @@
       "links": 5
     },
     {
-      "id": "dhp360-382",
-      "group": "dhp",
-      "rank": 5,
-      "links": 8
-    },
-    {
       "id": "thag16.10",
       "group": "thag",
       "rank": 8,
@@ -7197,19 +7191,19 @@
     {
       "id": "an6.31",
       "group": "an",
-      "rank": 3,
+      "rank": 4,
       "links": 2
     },
     {
       "id": "an6.117",
       "group": "an",
-      "rank": 4,
+      "rank": 5,
       "links": 2
     },
     {
       "id": "an8.79",
       "group": "an",
-      "rank": 5,
+      "rank": 6,
       "links": 2
     },
     {
@@ -7221,7 +7215,7 @@
     {
       "id": "an5.150",
       "group": "an",
-      "rank": 7,
+      "rank": 8,
       "links": 2
     },
     {
@@ -9053,12 +9047,6 @@
       "group": "an",
       "rank": 1,
       "links": 3
-    },
-    {
-      "id": "dhp76-89",
-      "group": "dhp",
-      "rank": 1,
-      "links": 1
     },
     {
       "id": "sn1.20",
@@ -11911,6 +11899,12 @@
       "links": 4
     },
     {
+      "id": "dhp360-382",
+      "group": "dhp",
+      "rank": 5,
+      "links": 7
+    },
+    {
       "id": "thag16.9",
       "group": "thag",
       "rank": 2,
@@ -12397,21 +12391,21 @@
       "links": 3
     },
     {
-      "id": "an5.89",
-      "group": "an",
+      "id": "iti79",
+      "group": "iti",
       "rank": 1,
       "links": 1
     },
     {
-      "id": "an5.149",
+      "id": "an5.89",
       "group": "an",
       "rank": 2,
       "links": 1
     },
     {
-      "id": "iti79",
-      "group": "iti",
-      "rank": 8,
+      "id": "an5.149",
+      "group": "an",
+      "rank": 3,
       "links": 1
     },
     {
@@ -21119,23 +21113,18 @@
     },
     {
       "source": "Beschützer",
-      "target": "dhp360-382",
+      "target": "thag16.10",
       "rank": 17
     },
     {
       "source": "Beschützer",
-      "target": "thag16.10",
+      "target": "mn108",
       "rank": 18
     },
     {
       "source": "Beschützer",
-      "target": "mn108",
-      "rank": 19
-    },
-    {
-      "source": "Beschützer",
       "target": "snp5.1",
-      "rank": 20
+      "rank": 19
     },
     {
       "source": "besitzt vier Grundlagen",
@@ -23856,11 +23845,6 @@
       "source": "die Absicht anderer",
       "target": "dn33",
       "rank": 2
-    },
-    {
-      "source": "die Anhänglichkeit losgelassen",
-      "target": "dhp76-89",
-      "rank": 1
     },
     {
       "source": "die ausführliche Bedeutung",
@@ -30234,42 +30218,42 @@
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an5.89",
+      "target": "iti79",
       "rank": 1
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an5.149",
+      "target": "an5.89",
       "rank": 2
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an6.31",
+      "target": "an5.149",
       "rank": 3
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an6.117",
+      "target": "an6.31",
       "rank": 4
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an8.79",
+      "target": "an6.117",
       "rank": 5
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an7.28",
+      "target": "an8.79",
       "rank": 6
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "an5.150",
+      "target": "an7.28",
       "rank": 7
     },
     {
       "source": "genießt.*Arbeit",
-      "target": "iti79",
+      "target": "an5.150",
       "rank": 8
     },
     {
@@ -38541,6 +38525,11 @@
       "source": "nicht auf mündliche Überlieferung",
       "target": "an3.65",
       "rank": 3
+    },
+    {
+      "source": "nicht beschämend",
+      "target": "dhp306-319",
+      "rank": 1
     },
     {
       "source": "nicht euer",
