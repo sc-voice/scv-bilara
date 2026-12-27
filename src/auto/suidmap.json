@@ -8904,6 +8904,7 @@
 	"dn1": {
 		"translation/de/sabbamitta": "sutta/dn",
 		"translation/en/sujato": "sutta/dn",
+		"translation/it/giovannizappa": "sutta/dn",
 		"translation/my/my-team": "sutta/dn",
 		"translation/ru/khantibalo": "sutta/dn",
 		"translation/ru/syrkin": "sutta/dn",
@@ -10757,6 +10758,10 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.5": {
+		"translation/en/kelly": "sutta/kn/mil",
+		"root/pli/ms": "sutta/kn/mil"
+	},
+	"mil5.3.6": {
 		"translation/en/kelly": "sutta/kn/mil",
 		"root/pli/ms": "sutta/kn/mil"
 	},
@@ -29710,9 +29715,6 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.12": {
-		"root/pli/ms": "sutta/kn/mil"
-	},
-	"mil5.3.6": {
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.7": {
