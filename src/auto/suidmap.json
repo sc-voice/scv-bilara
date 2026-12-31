@@ -1149,12 +1149,14 @@
 		"translation/en/sujato": "sutta/an/an3",
 		"translation/fr/sekha": "sutta/an/an3",
 		"translation/jpn/kaz": "sutta/an/an3",
+		"translation/lt/piyadassi": "sutta/an/an3",
 		"root/pli/ms": "sutta/an/an3"
 	},
 	"an3.102": {
 		"translation/de/sabbamitta": "sutta/an/an3",
 		"translation/en/sujato": "sutta/an/an3",
 		"translation/fr/sekha": "sutta/an/an3",
+		"translation/lt/piyadassi": "sutta/an/an3",
 		"root/pli/ms": "sutta/an/an3"
 	},
 	"an3.103": {
@@ -10773,6 +10775,10 @@
 		"translation/en/kelly": "sutta/kn/mil",
 		"root/pli/ms": "sutta/kn/mil"
 	},
+	"mil5.3.9": {
+		"translation/en/kelly": "sutta/kn/mil",
+		"root/pli/ms": "sutta/kn/mil"
+	},
 	"mn1": {
 		"translation/de/sabbamitta": "sutta/mn",
 		"translation/en/sujato": "sutta/mn",
@@ -11933,6 +11939,7 @@
 		"translation/de/sabbamitta": "sutta/mn",
 		"translation/en/sujato": "sutta/mn",
 		"translation/it/giovannizappa": "sutta/mn",
+		"translation/lt/piyadassi": "sutta/mn",
 		"translation/ru/sv": "sutta/mn",
 		"root/pli/ms": "sutta/mn"
 	},
@@ -20451,6 +20458,7 @@
 	"sn35.245": {
 		"translation/de/sabbamitta": "sutta/sn/sn35",
 		"translation/en/sujato": "sutta/sn/sn35",
+		"translation/lt/piyadassi": "sutta/sn/sn35",
 		"translation/ru/o": "sutta/sn/sn35",
 		"root/pli/ms": "sutta/sn/sn35"
 	},
@@ -21131,72 +21139,86 @@
 	"sn43.2": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.3": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.4": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.5": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.6": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.7": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.8": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.9": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.10": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.11": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.12": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.13": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.14-43": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
 		"translation/fr/christelle": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn43.44": {
 		"translation/de/sabbamitta": "sutta/sn/sn43",
 		"translation/en/sujato": "sutta/sn/sn43",
+		"translation/lt/piyadassi": "sutta/sn/sn43",
 		"root/pli/ms": "sutta/sn/sn43"
 	},
 	"sn44.1": {
@@ -25248,6 +25270,7 @@
 	"snp4.1": {
 		"translation/de/sabbamitta": "sutta/kn/snp/vagga4",
 		"translation/en/sujato": "sutta/kn/snp/vagga4",
+		"translation/lt/piyadassi": "sutta/kn/snp/vagga4",
 		"root/pli/ms": "sutta/kn/snp/vagga4"
 	},
 	"snp4.2": {
@@ -29724,9 +29747,6 @@
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.3.12": {
-		"root/pli/ms": "sutta/kn/mil"
-	},
-	"mil5.3.9": {
 		"root/pli/ms": "sutta/kn/mil"
 	},
 	"mil5.4.10": {
